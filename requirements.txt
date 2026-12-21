@@ -1,0 +1,3 @@
+cryptography>=41.0
+# Optional GUI dependency. Version 6 is the current open-source major release.
+PySimpleGUI>=6.0
