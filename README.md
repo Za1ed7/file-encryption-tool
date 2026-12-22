@@ -1,5 +1,9 @@
 # File Encryption Tool
 
+[![Tests](https://github.com/Za1ed7/file-encryption-tool/actions/workflows/tests.yml/badge.svg)](https://github.com/Za1ed7/file-encryption-tool/actions/workflows/tests.yml)
+![CI Python](https://img.shields.io/badge/CI%20Python-3.12-blue?logo=python&logoColor=white)
+[![License](https://img.shields.io/github/license/Za1ed7/file-encryption-tool?label=license)](https://github.com/Za1ed7/file-encryption-tool/blob/main/LICENSE)
+
 **Project author / primary developer: Za1ed7**
 
 
